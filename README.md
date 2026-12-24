@@ -1,20 +1,37 @@
 # 藻哥 Skill · Zaoge Skill
 
-养藻第五年，主养螺旋藻。
+**服务于全人类的末日生存技能库。**
 
-我研究的是一个人能不能把一部分食物生产拿回自己手里：家养微藻、低投入闭环、真实数据、失败也记录。
+不是纸上谈兵，不是转载拼凑。这里的每项技能都来自亲自下手验证：真实实践、真实数据、失败也记录。目标只有一个——当供应链断裂、城市系统停摆时，一个普通人靠阳光、水和自己的双手，还能活下去。
 
-这个仓库把我的家养微藻经验整理成一份可以被人和 AI 一起使用的 Skill：方法、材料、成本与失败记录，都在这里逐步保存。
+养藻第五年，主养螺旋藻。我研究的是一个人能不能把一部分食物和能源生产拿回自己手里：低投入、闭环、本地原料、能复制。
 
-## 内容
+## 技能模块
 
-- [SKILL.md](SKILL.md)：Skill 主文件，给 AI 助手读的使用说明与知识框架
-- [材料笔记：耐碱膜与除氯球](references/材料笔记.md)：池子用什么膜、进水怎么除余氯
+| 模块 | 内容 | 状态 |
+| --- | --- | --- |
+| 养螺旋藻 | 家养微藻培养、材料选型、成本与产量记录 | 已验证，持续记录中 |
+| 种土豆 | 低投入种植、留种、储存 | 待补入验证记录 |
+| 养鸡 | 饲料自给、蛋肉产出、疫病防控 | 待补入验证记录 |
+| 养鱼 | 小水体养殖、藻鱼共生、增氧与水质 | 待补入验证记录 |
+| 太阳能离网系统 | 光伏发电、储能、离网配电与负载管理 | 待补入验证记录 |
+| 极限生存技巧 | 水、火、庇护所、食物保存、应急处置 | 待补入验证记录 |
+
+状态说明：「已验证」= 有亲自实践记录和真实数据支撑，记录在本仓库内；「待补入」= 正在实践或整理，数据齐了才写入，不提前编造。
+
+## 仓库结构
+
+- [SKILL.md](SKILL.md)：Skill 主文件，给 AI 助手读的定位、规则与模块索引
+- [材料笔记：耐碱膜与除氯球](references/材料笔记.md)：已验证模块的第一份记录
+- [验证记录模板](templates/验证记录模板.md)：每项新技能、每次新测试，按这个模板记录，方便长期补充、维护和复测
 
 ## 原则
 
-只记录实验，不修饰结果。没核实的数据不写，失败和翻车照样记。
-极端低成本方法非极端情况请勿模仿；自己吃的东西，材料来源和安全性要自己把关，这里不是食品安全认证。
+1. 只写亲自验证过的。没做过的、没测出数据的，标「待补入」，不写成结论。
+2. 数据写清口径：干重还是鲜重、边际成本还是全成本、什么条件下测的。
+3. 失败和翻车照样记，失败记录和成功记录同等重要。
+4. 不做医疗功效承诺，不把个人自检说成第三方食品安全认证。
+5. 极端低成本方法非极端情况请勿模仿；自己吃的东西，材料来源和安全性自己把关。
 
 B站 / 知乎 / X 同名：藻哥生存学
 
@@ -26,4 +43,4 @@ B站 / 知乎 / X 同名：藻哥生存学
 
 ---
 
-*English summary: A home microalgae skill by Zaoge (藻哥生存学) — five years of growing spirulina at home, low-input closed-loop methods, real data, failures included.*
+*English summary: Zaoge Skill — a personally verified doomsday-survival skill library for everyone: home spirulina growing, potatoes, chickens, fish, off-grid solar + storage, and extreme survival techniques. Real practice, real data, failures included. Modules are only marked verified when backed by recorded first-hand tests.*

@@ -1,10 +1,20 @@
 # 藻哥 Skill · Zaoge Skill
 
-**服务于全人类的末日生存技能库。**
+**给粉丝的末日生存技能库，服务于全人类。**
+
+你在 B站、知乎、X 看到的藻哥生存学，背后的全部记录都在这里：做过什么实验、测出什么数据、翻过什么车、每个项目进展到哪一步。视频和帖子是片段，这个仓库是全本。
 
 不是纸上谈兵，不是转载拼凑。这里的每项技能都来自亲自下手验证：真实实践、真实数据、失败也记录。目标只有一个——当供应链断裂、城市系统停摆时，一个普通人靠阳光、水和自己的双手，还能活下去。
 
 养藻第五年，主养螺旋藻。我研究的是一个人能不能把一部分食物和能源生产拿回自己手里：低投入、闭环、本地原料、能复制。
+
+## 粉丝怎么用这个仓库
+
+1. **看记录**：每个技能模块、每个项目的实验过程和数据都在下面，点进去就能看，不用懂代码。
+2. **照着复刻**：材料选型、步骤、成本、失败坑都写清了。复刻前先看安全提醒，极端方法非极端情况请勿模仿。
+3. **装进你的 AI**：把 SKILL.md 给你的 AI 助手，它就会按藻哥的标准回答生存问题——只用验证过的数据，没做过的明确说没做过，不编数字。
+4. **跟进新项目**：我灵机一动开新项目（比如树莓派），就会在 projects/ 里新增一个文件夹，实验和学习成果持续往里装。点仓库右上角 Star 收藏、Watch 关注更新，新项目一立项你就能看到。
+5. **反馈和提问**：复刻遇到问题、数据对不上，在 Issues 里提，我看到会回；验证记录被推翻我会公开更正，不删旧账。
 
 ## 技能模块
 
@@ -23,6 +33,7 @@
 
 - [SKILL.md](SKILL.md)：Skill 主文件，给 AI 助手读的定位、规则与模块索引
 - [材料笔记：耐碱膜与除氯球](references/材料笔记.md)：已验证模块的第一份记录
+- [projects/](projects/README.md)：项目制更新区，每个新项目一个文件夹，实验、学习成果与资料都装在里面
 - [验证记录模板](templates/验证记录模板.md)：每项新技能、每次新测试，按这个模板记录，方便长期补充、维护和复测
 
 ## 原则
@@ -43,4 +54,4 @@ B站 / 知乎 / X 同名：藻哥生存学
 
 ---
 
-*English summary: Zaoge Skill — a personally verified doomsday-survival skill library for everyone: home spirulina growing, potatoes, chickens, fish, off-grid solar + storage, and extreme survival techniques. Real practice, real data, failures included. Modules are only marked verified when backed by recorded first-hand tests.*
+*English summary: Zaoge Skill — a fan-facing, personally verified doomsday-survival skill library: home spirulina growing, potatoes, chickens, fish, off-grid solar + storage, and extreme survival techniques. Real practice, real data, failures included. Modules are only marked verified when backed by recorded first-hand tests.*
